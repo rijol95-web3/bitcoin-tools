@@ -1,10 +1,10 @@
 {
-  "price_usd": 51212.815,
-  "change_24h_percent": -3.1427109764003696,
+  "price_usd": 49312.5,
+  "change_24h_percent": -5.099098401119277,
   "providers": [
     "CoinGecko",
     "Coinbase",
     "Kraken"
   ],
-  "updated_at": "2026-12-04T10:53:06.131631+00:00"
+  "updated_at": "2026-12-04T19:32:04.650793+00:00"
 }
